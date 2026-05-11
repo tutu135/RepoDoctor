@@ -1,0 +1,16 @@
+name: repodoctor
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      # Day 2+ dependencies. Day 1 CLI uses only the Python standard library.
+      - langgraph
+      - langchain
+      - fastapi
+      - uvicorn
+      - streamlit
+      - python-dotenv
+
